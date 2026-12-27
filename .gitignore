@@ -1,0 +1,7 @@
+password.txt
+files/
+.burekos-upload-*
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
